@@ -1,0 +1,377 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Encabezado superior */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+}
+
+.header-left, .header-center, .header-right {
+    display: flex;
+    align-items: center;
+}
+
+/* Servicio al cliente a la izquierda */
+.header-left {
+    flex: 1;
+}
+
+/* Logo centrado */
+.header-center {
+    flex: 1;
+    justify-content: center;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Área de inicio de sesión y carrito a la derecha */
+.header-right {
+    flex: 1;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+.header-right a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Contenedor del menú y barra de búsqueda */
+.menu-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #fff;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex: 1;
+}
+
+.menu a {
+    padding: 10px 20px;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 1px solid #333;
+    flex-shrink: 0;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    padding: 5px;
+}
+
+.search-bar button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2em;
+    color: #333;
+}
+
+/* Contenedor principal */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+section {
+    display: flex;
+    justify-content: center; /* Centra horizontalmente */
+    width: 80%;
+    height: 600px;
+    margin: 0 auto; /* Centra horizontalmente el section en la página */
+    margin-top: 50px; /* Añade espacio arriba */
+    margin-bottom: 50px; /* Añade espacio abajo */
+    border-radius: 6px;
+}
+
+section img{
+    width: 0px;
+    flex-grow: 1;
+    object-fit: cover;
+    opacity: .8;
+    transition: .5s ease;
+
+}
+section img:hover{
+    cursor: crosshair;
+    width: 30%;
+    opacity: 1;
+    filter: contrast(120%);
+
+}
+h2 {
+    font-family: 'Playfair Display', serif; /* Usa la fuente elegida */
+    font-size: 32px; /* Ajusta el tamaño según sea necesario */
+    color: #333; /* Cambia el color si lo deseas */
+    text-align: center; /* Alinea el texto a la izquierda */
+    margin: 0px 0% 0px 0px; /* Margen: arriba, derecha, abajo, izquierda */
+}
+
+
+
+/*para la transicion de las imagenes y columnas*/
+.product-gallery {
+    margin-left: 160px; /* Ajusta el valor según lo que necesites */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas por fila */
+    gap: 15px; /* espacio entre los productos */
+    width: 80%;
+    margin-top: 20px; /* Añade espacio arriba */
+  margin-bottom: 30px; /* Añade espacio abajo */
+    
+ }
+ .product {
+    position: relative;
+    width: 125%; /* para la separacion si lo para la pagina */
+    
+ }
+ 
+ .product img{
+    object-fit: cover;
+    background-color: #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1em;
+    color: #555;
+    border-radius: 6px;
+    width: 80%;
+    transition:0.8s ease-in-out;
+    aspect-ratio: 1 / 1; /* hace que cada cuadro sea cuadrado */
+ }
+    .product #img2{
+ margin-top: -105%;
+ 
+ }
+    h3{
+        font-family:cursive;
+         color: #333; /* Cambia el color del texto según desees */
+        }
+
+    h4{
+        font-family:cursive;
+        color: #333; /* Cambia el color del texto según desees */
+    }
+    
+    .product #img2:hover{
+        opacity:0;
+        cursor:pointer;
+        box-shadow: 0px 15px 25px;
+        
+    }
+
+    .product:hover .product img {
+        transform: scale(1.15) translateZ(0); /* Efecto de aumento al pasar el cursor */
+        transition: transform 0.5s ease, filter 0.5s ease; /* Suavidad en la animación */
+    }
+    
+    .product-gallery:hover > .product:not(:hover) img {
+        transform: scale(0.9); /* Reduce el tamaño de las imágenes no seleccionadas */
+        filter: brightness(0.5) saturate(0) contrast(1.2) blur(2px); /* Aplica un filtro */
+        transition: transform 0.5s ease, filter 0.5s ease; /* Transición suave */
+    }
+    
+    .product-gallery .product img {
+        will-change: transform, filter; /* Mejora el rendimiento de la animación */
+    }
+
+
+.image-container {
+    position: relative; /* Posición relativa para manipular elementos internos */
+    width: 100%; /* La imagen ocupa todo el contenedor */
+    display: inline-block; /* Asegura que el contenedor no ocupe todo el ancho */
+}
+
+.image-container img {
+    display: block;
+    width: 100%; /* Imagen ocupa todo el contenedor */
+    border-radius: 6px;
+}
+
+.image-text {
+    position: absolute; /* Superpone el texto sobre la imagen */
+    top: 50%; /* Centra verticalmente */
+    left: 50%; /* Centra horizontalmente */
+    transform: translate(-50%, -50%) scale(0.8); /* Pequeño por defecto */
+    color: white; /* Color del texto */
+    font-size: 1.5em; /* Tamaño del texto */
+    font-weight: bold; /* Negrita */
+    text-align: center; /* Centra el texto */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Sombra para visibilidad */
+    opacity: 0; /* Inicialmente invisible */
+    transition: transform 0.5s ease, opacity 0.5s ease; /* Suavidad en la animación */
+}
+
+.image-container:hover .image-text {
+    opacity: 1; /* Hace visible el texto al pasar el cursor */
+    transform: translate(-50%, -50%) scale(1.15); /* Agranda el texto */
+}
+
+
+/*aca */
+
+
+.image-container {
+    position: relative; /* Posición relativa para manipular elementos internos */
+    width: 80%; /* La imagen ocupa todo el contenedor */
+    display: inline-block; /* Asegura que el contenedor no ocupe todo el ancho */
+}
+
+.image-container img {
+    display: block;
+    width: 100%; /* Imagen ocupa todo el contenedor */
+    border-radius: 6px;
+}
+
+.image-text {
+    position: absolute; /* Superpone el texto sobre la imagen */
+    top: 50%; /* Centra verticalmente */
+    left: 50%; /* Centra horizontalmente */
+    transform: translate(-50%, -50%) scale(0.8); /* Pequeño por defecto */
+    color: white; /* Color del texto */
+    font-size: 1.5em; /* Tamaño del texto */
+    font-weight: bold; /* Negrita */
+    text-align: center; /* Centra el texto */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Sombra para visibilidad */
+    opacity: 0; /* Inicialmente invisible */
+    transition: transform 0.5s ease, opacity 0.5s ease; /* Suavidad en la animación */
+    margin: -180px 0% 0px 0px; /* Margen: arriba, derecha, abajo, izquierda */
+}
+
+.image-container:hover .image-text {
+    opacity: 1; /* Hace visible el texto al pasar el cursor */
+    transform: translate(-50%, -50%) scale(1.5); /* Agranda el texto */
+}
+
+    /*para el pie de pagiana de la pagina*/
+    .pie-pagina {
+        width: 100%;
+        background-color: #0a141d;
+      }
+    
+      .pie-pagina .grupo-1 {
+        width: 100%;
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-gap: 50px;
+        padding: 45px 0px;
+      }
+    
+      .pie-pagina .grupo-1 .box.logo {
+        display: flex;
+        justify-content: flex-end;
+      }
+    
+      .pie-pagina .grupo-1 .box figure {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    
+      .pie-pagina .grupo-1 .box figure img {
+        width: 250px;
+      }
+    
+      .pie-pagina .grupo-1 .box h2 {
+        color: #fff;
+        margin-bottom: 25px;
+        font-size: 20px;
+      }
+    
+      .pie-pagina .grupo-1 .box p {
+        color: #efefef;
+        margin-bottom: 10px;
+      }
+    
+      .pie-pagina .grupo-1 .box p.sobre-nosotros {
+        font-family: 'Georgia', serif; /* Cambia el tipo de letra */
+        font-size: 18px; /* Tamaño más elegante */
+        line-height: 1.6; /* Mejora la legibilidad */
+      }
+    
+      .pie-pagina .grupo-1 .box.siguenos {
+        grid-column: 3;
+        align-self: start;
+      }
+    
+      .pie-pagina .grupo-1 .red-social a {
+        display: inline-block;
+        text-decoration: none;
+        width: 45px;
+        height: 45px;
+        line-height: 45px;
+        color: #fff;
+        margin-right: 15px; /* Aumenta la separación entre los íconos */
+        background-color: #0d2033;
+        text-align: center;
+        transition: all 300ms ease;
+      }
+    
+      .pie-pagina .grupo-1 .red-social a:hover {
+        color: aqua;
+      }
+    
+      .pie-pagina .grupo-2 {
+        background-color: #0a1a2a;
+        padding: 15px 10px;
+        text-align: center;
+        color: #fff;
+      }
+    
+      .pie-pagina .grupo-2 small {
+        font-size: 15px;
+      }
+    
+      @media screen and (max-width: 800px) {
+        .pie-pagina .grupo-1 {
+          grid-template-columns: repeat(1, 1fr);
+          text-align: center;
+        }
+    
+        .pie-pagina .grupo-1 .box.siguenos {
+          grid-column: auto;
+        }
+      }
+    
+
+
+
+
+

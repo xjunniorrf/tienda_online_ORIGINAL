@@ -1,0 +1,114 @@
+
+Array
+(
+    [detalles] => Array
+        (
+            [id] => 0AX581795P207511X
+            [intent] => CAPTURE
+            [status] => COMPLETED
+            [purchase_units] => Array
+                (
+                    [0] => Array
+                        (
+                            [reference_id] => default
+                            [amount] => Array
+                                (
+                                    [currency_code] => USD
+                                    [value] => 27.00
+                                )
+
+                            [payee] => Array
+                                (
+                                    [email_address] => sb-vt4yx33578530@business.example.com
+                                    [merchant_id] => AU6CPNUAXYJB4
+                                )
+
+                            [shipping] => Array
+                                (
+                                    [name] => Array
+                                        (
+                                            [full_name] => John Doe
+                                        )
+
+                                    [address] => Array
+                                        (
+                                            [address_line_1] => Free Trade Zone
+                                            [admin_area_2] => Lima
+                                            [admin_area_1] => Lima
+                                            [postal_code] => 07001
+                                            [country_code] => PE
+                                        )
+
+                                )
+
+                            [payments] => Array
+                                (
+                                    [captures] => Array
+                                        (
+                                            [0] => Array
+                                                (
+                                                    [id] => 6FE6495940733384H
+                                                    [status] => COMPLETED
+                                                    [amount] => Array
+                                                        (
+                                                            [currency_code] => USD
+                                                            [value] => 27.00
+                                                        )
+
+                                                    [final_capture] => 1
+                                                    [seller_protection] => Array
+                                                        (
+                                                            [status] => ELIGIBLE
+                                                            [dispute_categories] => Array
+                                                                (
+                                                                    [0] => ITEM_NOT_RECEIVED
+                                                                    [1] => UNAUTHORIZED_TRANSACTION
+                                                                )
+
+                                                        )
+
+                                                    [create_time] => 2024-11-20T07:18:01Z
+                                                    [update_time] => 2024-11-20T07:18:01Z
+                                                )
+
+                                        )
+
+                                )
+
+                        )
+
+                )
+
+            [payer] => Array
+                (
+                    [name] => Array
+                        (
+                            [given_name] => John
+                            [surname] => Doe
+                        )
+
+                    [email_address] => sb-dtlgy34199582@business.example.com
+                    [payer_id] => KZXGCCG2T4DAA
+                    [address] => Array
+                        (
+                            [country_code] => PE
+                        )
+
+                )
+
+            [create_time] => 2024-11-20T07:17:53Z
+            [update_time] => 2024-11-20T07:18:01Z
+            [links] => Array
+                (
+                    [0] => Array
+                        (
+                            [href] => https://api.sandbox.paypal.com/v2/checkout/orders/0AX581795P207511X
+                            [rel] => self
+                            [method] => GET
+                        )
+
+                )
+
+        )
+
+)

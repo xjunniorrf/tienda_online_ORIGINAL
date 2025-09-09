@@ -1,0 +1,32 @@
+/* Asegurar estilo uniforme para las imágenes en tarjetas */
+.card img {
+    width: 100%; /* Imagen ocupa todo el ancho del contenedor */
+    height: 450px; /* Tamaño fijo para mantener consistencia */
+    object-fit: cover; /* Ajuste sin deformación */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Animación suave */
+    border-radius: 8px 8px 0 0; /* Redondea solo la parte superior */
+  }
+  
+  /* Efecto hover en las imágenes */
+  .card img:hover {
+    transform: scale(1.1); /* Agranda un 10% */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); /* Sombra más fuerte */
+  }
+  
+  /* Opcional: Estilo general para las tarjetas */
+  .card {
+    overflow: hidden; /* Evita desbordamientos de imágenes */
+    border-radius: 8px; /* Bordes redondeados */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra inicial */
+    transition: box-shadow 0.3s ease;
+  }
+  
+  /* Sombra más intensa al pasar el mouse sobre la tarjeta */
+  .card:hover {
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  }
+  #footer {
+    margin-top: 50px; /* Espacio externo por arriba */
+  }
+  
+ 
